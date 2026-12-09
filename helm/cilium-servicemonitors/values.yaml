@@ -33,6 +33,16 @@ hubble:
       replacement: ${1}
   metricRelabelings: []  # @schema itemProperties: {}; itemRef: schemas/relabel-config.json
 
+hubbleMetrics:
+  enabled: true
+  scrapeInterval: 60s
+  relabelings:  # @schema itemProperties: {}; itemRef: schemas/relabel-config.json
+    - sourceLabels:
+      - __meta_kubernetes_pod_node_name
+      targetLabel: node
+      replacement: ${1}
+  metricRelabelings: []  # @schema itemProperties: {}; itemRef: schemas/relabel-config.json
+
 operator:
   enabled: true
   scrapeInterval: 60s
