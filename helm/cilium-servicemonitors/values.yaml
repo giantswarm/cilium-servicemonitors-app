@@ -34,7 +34,7 @@ hubble:
   metricRelabelings: []  # @schema itemProperties: {}; itemRef: schemas/relabel-config.json
 
 hubbleMetrics:
-  enabled: true
+  enabled: false
   scrapeInterval: 60s
   relabelings:  # @schema itemProperties: {}; itemRef: schemas/relabel-config.json
     - sourceLabels:

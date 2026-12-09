@@ -16,7 +16,7 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ### Added
 
-- Scrape the Hubble flow metrics of the Cilium agents when Cilium exports them.
+- Optionally scrape the Hubble flow metrics of the Cilium agents (`hubbleMetrics.enabled`, off by default).
 - Declare the `io.giantswarm.application.managed` (`true`) annotation, the last field this
   chart was missing from the
   [chart metadata standard](https://docs.giantswarm.io/reference/platform-api/chart-metadata/).

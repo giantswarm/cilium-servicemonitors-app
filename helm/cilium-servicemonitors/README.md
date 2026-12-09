@@ -29,7 +29,7 @@ Cilium ServiceMonitors
 | hubble.relabelings[0].targetLabel | string | `"node"` |  |
 | hubble.relabelings[0].replacement | string | `"${1}"` |  |
 | hubble.metricRelabelings | list | `[]` |  |
-| hubbleMetrics.enabled | bool | `true` |  |
+| hubbleMetrics.enabled | bool | `false` |  |
 | hubbleMetrics.scrapeInterval | string | `"60s"` |  |
 | hubbleMetrics.relabelings[0].sourceLabels[0] | string | `"__meta_kubernetes_pod_node_name"` |  |
 | hubbleMetrics.relabelings[0].targetLabel | string | `"node"` |  |
