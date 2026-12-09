@@ -193,6 +193,32 @@
                 }
             }
         },
+        "hubbleMetrics": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "enabled": {
+                    "type": "boolean"
+                },
+                "metricRelabelings": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/relabel-config.json"
+                    }
+                },
+                "relabelings": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/relabel-config.json",
+                        "type": "object",
+                        "unevaluatedProperties": false
+                    }
+                },
+                "scrapeInterval": {
+                    "type": "string"
+                }
+            }
+        },
         "managementCluster": {
             "type": "string"
         },
