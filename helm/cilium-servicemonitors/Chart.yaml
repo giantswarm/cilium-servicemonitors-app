@@ -1,8 +1,8 @@
 apiVersion: v2
 description: Cilium ServiceMonitors
 name: cilium-servicemonitors
-version: 0.2.0
-appVersion: 0.2.0
+version: 0.3.0
+appVersion: 0.3.0
 icon: https://s.giantswarm.io/app-icons/cilium/1/dark.svg
 annotations:
   io.giantswarm.application.team: cabbage
