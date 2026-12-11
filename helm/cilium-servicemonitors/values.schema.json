@@ -206,6 +206,9 @@
                         "$ref": "#/$defs/relabel-config.json"
                     }
                 },
+                "port": {
+                    "type": "string"
+                },
                 "relabelings": {
                     "type": "array",
                     "items": {
