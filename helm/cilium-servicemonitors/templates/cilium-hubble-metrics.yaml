@@ -11,7 +11,7 @@ spec:
   - honorLabels: true
     interval: {{ .Values.hubbleMetrics.scrapeInterval }}
     path: /metrics
-    port: hubble-metrics
+    port: {{ .Values.hubbleMetrics.port }}
     {{- if .Values.hubbleMetrics.metricRelabelings }}
     metricRelabelings:
     {{- tpl (toYaml .Values.hubbleMetrics.metricRelabelings | nindent 4) . }}

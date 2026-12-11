@@ -7,6 +7,10 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+### Added
+
+- Make the port of the Hubble flow metrics PodMonitor configurable, for Cilium installations that don't name the Hubble metrics port, such as AKS with Advanced Container Networking Services.
+
 ## [0.3.0] - 2026-12-09
 
 ### Fixed
